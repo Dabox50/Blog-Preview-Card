@@ -1,0 +1,110 @@
+@font-face {
+    font-family: 'Figtree-ExtraBold';
+    src: url(./assets/fonts/static/Figtree-ExtraBold.ttf) format('truetype');
+}
+@font-face {
+    font-family: 'Figtree-Medium';
+    src: url(./assets/fonts/static/Figtree-Medium.ttf) format('truetype');
+}
+@font-face {
+    font-family: 'Figtree-Italic';
+    src: url(./assets/fonts/Figtree-Italic-VariableFont_wght.ttf) format('truetype');
+}
+@font-face {
+    font-family: 'Figtree-VariableFont_wght';
+    src: url(./assets/fonts/Figtree-VariableFont_wght.ttf) format('truetype');
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: hsl(47, 88%, 63%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+main{
+    background-color: hsl(0, 0%, 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 30%;
+    height: 550px;
+    border: 1px solid;
+    border-radius: 10px;
+    box-shadow: 5px 8px 0 1px rgb(0, 0, 0);
+}
+.image1{
+    width: 90%;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+.content{
+    margin-left: 10px;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.content1{
+    background-color: hsl(47, 88%, 63%);
+    color: hsl(0, 0%, 7%);
+    width: 20%;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    margin: 10px;
+    letter-spacing: 1px;
+    font-weight: 700;
+    font-family: 'Figtree-Medium', sans-serif;
+}
+.content2{
+    color: hsl(0, 0%, 42%);
+    font-family: 'Figtree-Medium', sans-serif;
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 50;
+    margin: 10px 10px;
+}
+.content3{
+    color: hsl(0, 0%, 7%);
+    font-family: 'Figtree-Medium', sans-serif;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    margin: 10px 10px;
+}
+.content3:hover{
+    color: hsl(47, 88%, 63%);
+    cursor: pointer;
+}
+.content4{
+    width: 90%;
+    color: hsl(0, 0%, 42%);
+    font-family: 'Figtree-Medium', sans-serif;
+    font-size: 17px;
+    font-style: normal;
+    margin: 10px 10px 30px 10px;
+}
+.creator{
+    display: flex;
+    align-items: center;
+}
+.image2{
+    width: 35px;
+    margin-left: 10px;
+}
+.content5{
+    color: hsl(0, 0%, 7%);
+    letter-spacing: 1px;
+    font-family: 'Figtree-Medium', sans-serif;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 600;
+    margin: 10px 10px;
+}
